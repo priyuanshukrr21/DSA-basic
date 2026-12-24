@@ -6,7 +6,7 @@ int search(vector<int>& nums, int target) {
 
         if (nums[mid] == target)
             return mid;
-        else if (nums[mid] < target)
+        else if (nums[max] < target)
             low = mid + 1;
         else
             high = mid - 1;
